@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "PdTpizheLOQ=",
+  "success": true,
+  "projectFilePath": "/Users/hakoobzm/Desktop/Csharp/depart/src/AutoNova.Creation/AutoNova.Creation.csproj",
+  "expectedPackageFiles": [
+    "/Users/hakoobzm/.nuget/packages/microsoft.extensions.dependencyinjection/10.0.0/microsoft.extensions.dependencyinjection.10.0.0.nupkg.sha512",
+    "/Users/hakoobzm/.nuget/packages/microsoft.extensions.dependencyinjection.abstractions/10.0.0/microsoft.extensions.dependencyinjection.abstractions.10.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
