@@ -24,12 +24,11 @@ public class CreditClassique(decimal tauxAnnuel, int dureeMois) : IFinancement
     public decimal Mensualite(decimal montantTtc) => Math.Round(CoutTotal(montantTtc) / dureeMois, 2);
 }
 
-// Partie A.3 : location avec option d'achat (voir l'énoncé pour les règles de calcul)
 public class LocationAvecOptionAchat : IFinancement
 {
     private const int Duree = 36;
-    private const decimal TauxLoyer = 0.022m;        // loyer mensuel : 2,2 % du TTC
-    private const decimal TauxOptionAchat = 0.40m;   // option d'achat finale : 40 % du TTC
+    private const decimal TauxLoyer = 0.022m;        
+    private const decimal TauxOptionAchat = 0.40m;   
 
     public string Nom => $"LOA {Duree} mois";
     public int DureeMois => Duree;

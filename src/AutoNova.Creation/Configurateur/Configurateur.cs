@@ -3,7 +3,6 @@ using AutoNova.Creation.Parametres;
 
 namespace AutoNova.Creation.Configurateur;
 
-/// <summary>Les étapes de configuration d'un véhicule (le Builder). TResultat : ce que produit le builder.</summary>
 public interface IConfigurateur<out TResultat>
 {
     void PourModele(Modele modele);
@@ -15,7 +14,6 @@ public interface IConfigurateur<out TResultat>
 public sealed record Configuration(Modele Modele, string Couleur, IReadOnlyList<Option> Options,
     decimal PrixHt, decimal PrixTtc);
 
-// Partie B.1 : le builder qui produit une Configuration validée et chiffrée
 public class ConfigurationBuilder(IParametresVente parametres) : IConfigurateur<Configuration>
 {
     private Modele? _modele;
@@ -60,7 +58,6 @@ public class ConfigurationBuilder(IParametresVente parametres) : IConfigurateur<
     }
 }
 
-// Partie B.3 : un second builder, autre représentation des mêmes étapes
 public class FicheTexteBuilder : IConfigurateur<string>
 {
     public void PourModele(Modele modele) => throw new NotImplementedException();
@@ -69,7 +66,6 @@ public class FicheTexteBuilder : IConfigurateur<string>
     public string Resultat() => throw new NotImplementedException();
 }
 
-// Partie B.2 : le directeur
 public class Packs
 {
     public TResultat Famille<TResultat>(IConfigurateur<TResultat> configurateur, Modele modele)
