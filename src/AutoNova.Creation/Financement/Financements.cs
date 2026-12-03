@@ -1,6 +1,5 @@
 namespace AutoNova.Creation.Financement;
 
-/// <summary>Un mode de financement (le produit du Factory Method).</summary>
 public interface IFinancement
 {
     string Nom { get; }
@@ -17,7 +16,6 @@ public class PaiementComptant : IFinancement
     public decimal CoutTotal(decimal montantTtc) => montantTtc;
 }
 
-/// <summary>Crédit à intérêts simples : coût total = montant × (1 + taux annuel × durée en années).</summary>
 public class CreditClassique(decimal tauxAnnuel, int dureeMois) : IFinancement
 {
     public string Nom => $"Crédit {dureeMois} mois";

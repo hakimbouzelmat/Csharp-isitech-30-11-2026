@@ -6,10 +6,8 @@ public enum Energie { Electrique, Essence }
 
 public record Modele(string Nom, TypeVehicule Type, Energie Energie, decimal PrixHt);
 
-/// <summary>Une option. <c>ReserveeA</c> vaut null si l'option convient à tous les types de véhicule.</summary>
 public record Option(string Code, string Libelle, decimal PrixHt, TypeVehicule? ReserveeA = null);
 
-/// <summary>Les modèles et options vendus par AutoNova.</summary>
 public static class Catalogue
 {
     public static readonly Modele AsterE = new("Aster E", TypeVehicule.Automobile, Energie.Electrique, 24_900m);
